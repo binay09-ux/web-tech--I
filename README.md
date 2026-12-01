@@ -1,4 +1,4 @@
 ![Table img](Table.png)
 ![Form Img](Form.png)
-![Pokhara](Pokhara(1))
-![Pokhara](Pokhara(2))
+![Pokhara](Pokharaa(1))
+![Pokhara](Pokharaa(2))
